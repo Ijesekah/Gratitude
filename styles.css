@@ -19,3 +19,12 @@ body{
     font-family: cursive;
     font-size: 110px;
 }
+h4{
+    text-align: center;
+    color: #c97f8b;
+    font-family: cursive;
+    font-size: larger;
+}
+.closing{
+    text-align: center;
+}

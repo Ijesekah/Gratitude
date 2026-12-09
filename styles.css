@@ -28,3 +28,12 @@ h4{
 .closing{
     text-align: center;
 }
+.footer{
+    text-align: center;
+    border-radius: 10px;
+    background-color: #c97f8b;
+    border: none;
+    padding: 10px;
+    padding-bottom: 10px;
+    
+}

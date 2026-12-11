@@ -6,6 +6,7 @@ show gratitude to them.:D
 1. HTML-This stands for <b>Hyper Text Markup Language</b>.It's a programming language used to write text for websites.I used
 it to write all the text in this project.
 2. CSS-It stands for <b>Cascading Style Sheet</b>.It is used to add the colours,styles and fonts to websites.The colours and styles you see on my website is created with css.
+3. Javascript-I used it to carry out functions in my project.It is a programming language tahtcarry out some complex tasks and perform basic math to set time and values.
 # AI usage
-None
+I used AI for debuggung my Javascript and for generating Javascript codes.I used it for someof the css codes also.
 ### Author-Amurawaye Ijesekah

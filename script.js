@@ -1,0 +1,1 @@
+const text = "WHAT I'M GRATEFUL FOR..."
